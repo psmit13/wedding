@@ -24,7 +24,7 @@
     "Guruhari Pramukh Swami Maharaj": "ગુરુહરિ પ્રમુખસ્વામી મહારાજ",
     "Pragat Guruhari Mahant Swami Maharaj": "પ્રગટ ગુરુહરિ મહંતસ્વામી મહારાજ",
     "<b>Grandson of</b>Late Ratilalbhai Patel &amp; Late Taraben Patel": "<b>પૌત્ર</b>સ્વ. રતિલાલભાઈ પટેલ અને સ્વ. તારાબેન પટેલ",
-    "<b>Daughter of</b>Kalpeshbhai &amp; Manishaben Prajapati": "<b>પુત્રી</b>કલ્પેશભાઈ અને મનીષબેન પ્રજાપતિ",
+    "<b>Daughter of</b>Kalpeshbhai &amp; Manishaben Prajapati": "<b>પુત્રી</b>કલ્પેશભાઈ અને મનીષાબેન પ્રજાપતિ",
     "weds": "&amp;",
     "Join us": "પધારશો",
     "Jaan Prasthan": "જાન પ્રસ્થાન",
