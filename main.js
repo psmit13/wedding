@@ -49,7 +49,7 @@
     "Own vehicle": "પોતાનું વાહન",
     "Bus transport": "બસમાં",
     "Which bus?": "કઈ બસ?",
-    "Bus from Vadodara<small>Atladara BAPS Mandir · 6:00 AM</small>": "વડોદરાથી બસ<small>અટલાદરા BAPS મંદિર · સવારે ૬:૦૦</small>",
+    "Bus from Vadodara<small>Departs from Atladara BAPS Mandir · 4:30 AM</small>": "વડોદરાથી બસ<small>અટલાદરા BAPS મંદિરથી ઉપડશે · સવારે ૪:૩૦</small>",
     "Bus from Ahmedabad<small>Vaishnodevi Circle · 8:00 AM</small>": "અમદાવાદથી બસ<small>વૈષ્ણોદેવી સર્કલ · સવારે ૮:૦૦</small>",
     "Send RSVP": "મોકલો",
     "Thank you": "આભાર",
