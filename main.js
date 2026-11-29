@@ -60,7 +60,7 @@
     "Please let us know if you can attend.": "કૃપા કરી જણાવો કે આપ આવી શકશો કે નહીં.",
     "Please enter a valid phone number.": "કૃપા કરી સાચો ફોન નંબર લખો.",
     "Please choose India or Canada.": "કૃપા કરી ભારત કે કેનેડા પસંદ કરો.",
-    "Enter a number between 1 and 30.": "૧ થી ૩૦ વચ્ચેની સંખ્યા લખો.",
+    "Enter a number between 1 and 2.": "૧ થી ૨ વચ્ચેની સંખ્યા લખો.",
     "Please choose how you will travel.": "કૃપા કરી કેવી રીતે આવશો તે પસંદ કરો.",
     "Please choose a bus.": "કૃપા કરી બસ પસંદ કરો.",
     "Sending…": "મોકલાય છે…",
@@ -209,7 +209,7 @@
   form.addEventListener("input", e => { if (e.target.name) setErr(e.target.name, ""); });
   $$(".stepper button", form).forEach(b => b.addEventListener("click", () => {
     const i = form.elements.guest_count;
-    i.value = Math.min(30, Math.max(1, (parseInt(i.value, 10) || 1) + Number(b.dataset.step)));
+    i.value = Math.min(2, Math.max(1, (parseInt(i.value, 10) || 1) + Number(b.dataset.step)));
   }));
 
   function setErr(name, text) { const e = $(`.err[data-for="${name}"]`, form); if (e) { e.dataset.en = text || ""; e.textContent = t(text || ""); } return !text; }
@@ -223,7 +223,7 @@
     need("attending_from", "Please choose India or Canada.", attendingYes);
     const yes = val("attending") === "yes";
     const n = parseInt(val("guest_count"), 10);
-    if (!setErr("guest_count", yes && !(n >= 1 && n <= 30) ? "Enter a number between 1 and 30." : "")) ok = false;
+    if (!setErr("guest_count", yes && !(n >= 1 && n <= 2) ? "Enter a number between 1 and 2." : "")) ok = false;
     need("transportation", "Please choose how you will travel.", yes);
     need("bus_route", "Please choose a bus.", yes && val("transportation") === "bus");
     return ok;
