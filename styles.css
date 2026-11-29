@@ -296,7 +296,7 @@ input:focus-visible{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,130,4
 .cv-logo{width:16cqw}
 .mw-pair{margin-top:2cqw}
 .mw-pair .mw-ev{margin:0}
-.mw-time{font-size:3.3cqw;font-weight:500;line-height:1.35}
+.mw-time{font-size:3.3cqw;font-weight:700;line-height:1.35}
 /* round 14: small emblem header, readable host names, lineage under each name */
 .mg-hdr{position:absolute;left:0;right:0;top:calc(3.2svh + env(safe-area-inset-top));text-align:center}
 .mg-hdr .mg-emblem{width:10cqw;height:7.1cqw;margin:0 auto 1.2cqw}
