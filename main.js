@@ -186,7 +186,7 @@
   } else $$(".reveal").forEach(el => el.classList.add("in"));
 
   /* ---------- countdown to 21 Jan 2027, 8:00 AM India time ---------- */
-  const target = Date.parse("2027-01-21T08:00:00+05:30");
+  const target = Date.parse("2027-01-21T07:00:00+05:30");
   const cd = $("#countdown");
   function tick() {
     let d = Math.max(0, target - Date.now());
