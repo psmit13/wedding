@@ -446,3 +446,5 @@ html:lang(gu) .pg-lagna .lg-couple>.script{font-family:var(--display);font-style
 .couple-slider .cs-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}
 @keyframes cs-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.couple-slider .cs-track{animation:none}.couple-slider{overflow-x:auto}}
+
+.rsvp-block{padding-top:clamp(24px,4svh,40px)}
